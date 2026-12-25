@@ -1,2 +1,3 @@
-# Systemd_Timer_Jitter_Auditor
-Auto-verified micro_utility.
+# Systemd Timer Jitter Auditor
+
+Audits `systemctl list-timers --all` drift and `AccuracySec` coalescing windows.
