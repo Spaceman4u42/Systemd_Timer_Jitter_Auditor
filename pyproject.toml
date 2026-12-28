@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "systemd-timer-jitter-auditor"
+version = "1.0.0"
+readme = "README.md"
+requires-python = ">=3.9"
+description = "Systemd_Timer_Jitter_Auditor"
+[project.scripts]
+systemd-timer-jitter-auditor = "systemd_timer_jitter_auditor:main"
+[project.urls]
+Homepage = "https://github.com/Spaceman4u42/Systemd_Timer_Jitter_Auditor"
+Storefront = "https://Spaceman4u42.github.io"
+Funding = "https://paypal.me/JonathanDurbin111"
+Sponsor = "https://github.com/sponsors/Spaceman4u42"
